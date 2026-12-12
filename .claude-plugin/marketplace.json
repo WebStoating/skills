@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "software-project-audit",
-      "description": "Risk-based, evidence-driven audit of Python and JS/TS projects with pinned Docker scanners and a validated report.",
+      "description": "Risk-based, evidence-driven audit of Python and JS/TS projects with pinned Docker scanners, a validated report and a branded PDF summary.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/WebStoating/software-project-audit.git",
